@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+sentence-transformers
+# EmbeddingGemma preview transformers 권장 (Google 문서 기준)
+git+https://github.com/huggingface/transformers@v4.56.0-Embedding-Gemma-preview
+
+torch>=2.4.0
