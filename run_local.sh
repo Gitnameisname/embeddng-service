@@ -57,4 +57,4 @@ python -m pip install -r requirements.txt
 echo "[3/3] Starting server ..."
 echo "Tip: HF_TOKEN이 필요하면 'export HF_TOKEN=...' 또는 .env에 넣으세요."
 echo
-exec python -m uvicorn app.main:app --host "$HOST" --port "$PORT" --reload
+exec python -m uvicorn app.main:app --host "$HOST" --port "$PORT"
